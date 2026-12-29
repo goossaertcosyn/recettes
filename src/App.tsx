@@ -33,8 +33,10 @@ const formatIngredientDisplay = (item: { name: string; quantity: number | null; 
 
 function App() {
   const { recipes, fetchRecipes, importRecipesFromJson, generateShoppingListFromMealPlans, resetApp } = useRecipeStore();
-  const [numPeople, setNumPeople] = useState<number>(2);
-  const [numRecipes, setNumRecipes] = useState<number>(3);
+  const [numPeopleInput, setNumPeopleInput] = useState('2');
+  const [numRecipesInput, setNumRecipesInput] = useState('3');
+  const numPeople = Math.max(1, Number.parseInt(numPeopleInput, 10) || 1);
+  const numRecipes = Math.max(1, Math.min(Number.parseInt(numRecipesInput, 10) || 1, recipes.length));
   const [generatedRecipes, setGeneratedRecipes] = useState<Recipe[]>([]);
   const [shoppingList, setShoppingList] = useState<ShoppingListItem[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
@@ -259,13 +261,19 @@ function App() {
   };
 
   const handleNumPeopleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = parseInt(e.target.value) || 1;
-    setNumPeople(Math.max(1, value));
+    setNumPeopleInput(e.target.value);
+  };
+
+  const handleNumPeopleBlur = () => {
+    setNumPeopleInput(String(numPeople));
   };
 
   const handleNumRecipesChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = parseInt(e.target.value) || 1;
-    setNumRecipes(Math.max(1, Math.min(value, recipes.length)));
+    setNumRecipesInput(e.target.value);
+  };
+
+  const handleNumRecipesBlur = () => {
+    setNumRecipesInput(String(numRecipes));
   };
 
   const handleToggleChecked = (itemId: string) => {
@@ -431,8 +439,10 @@ function App() {
               </label>
               <input
                 type="number"
-                value={numPeople}
+                inputMode="numeric"
+                value={numPeopleInput}
                 onChange={handleNumPeopleChange}
+                onBlur={handleNumPeopleBlur}
                 min="1"
                 className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm md:text-base"
               />
@@ -443,8 +453,10 @@ function App() {
               </label>
               <input
                 type="number"
-                value={numRecipes}
+                inputMode="numeric"
+                value={numRecipesInput}
                 onChange={handleNumRecipesChange}
+                onBlur={handleNumRecipesBlur}
                 min="1"
                 max={recipes.length}
                 className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm md:text-base"
