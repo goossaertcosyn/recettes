@@ -3256,5 +3256,334 @@
         ],
         "createdAt": "2026-10-03T00:00:00Z",
         "updatedAt": "2026-10-03T00:00:00Z"
+    },
+    {
+        "id": "50",
+        "name": "Lasagnes aux lentilles façon bolo",
+        "description": "Une bonne bolo en version végé !",
+        "category": "plat",
+        "prepTime": 5,
+        "cookTime": 40,
+        "portions": 4,
+        "difficulty": "Très facile",
+        "ingredients": [
+            {
+                "name": "lasagnes (cru)",
+                "quantity": 180,
+                "unit": "g"
+            },
+            {
+                "name": "lentilles (cuisinées façon bolognaise)",
+                "quantity": 800,
+                "unit": "g"
+            },
+            {
+                "name": "béchamel",
+                "quantity": 400,
+                "unit": "ml"
+            },
+            {
+                "name": "mozzarella (râpée)",
+                "quantity": 120,
+                "unit": "g"
+            },
+            {
+                "name": "herbes de Provence",
+                "quantity": 2,
+                "unit": "cuillère à café"
+            }
+        ],
+        "steps": [
+            {
+                "description": "Préchauffez le four à 180°C. Dans un plat à gratin (le nôtre fait 28 x 19 cm), ajoutez une couche de béchamel, suivie des feuilles de lasagnes et des lentilles façon bolognaise avec leur sauce. Répétez l’opération sur deux couches ou jusqu’à épuisement des ingrédients."
+            },
+            {
+                "description": "Terminez par une couche de béchamel et de mozzarella râpée. Poivrez, ajoutez les herbes de Provence puis enfournez 35 à 40 minutes à 180°C."
+            },
+            {
+                "description": "Servez les lasagnes aux lentilles façon bolo dans une assiette, avec une salade verte assaisonnée selon vos goûts. Dégustez aussitôt, c'est prêt !"
+            }
+        ],
+        "tags": [
+            "végétarien",
+            "lasagnes",
+            "lentilles",
+            "four"
+        ],
+        "source": "https://jow.fr/recipes/lasagnes-aux-lentilles-facon-bolo-9ekcdudagfoke5j813z9",
+        "createdAt": "2026-12-29T00:00:00Z",
+        "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+        "id": "51",
+        "name": "Bowl pois chiches, fondue de poireaux & œuf",
+        "description": "Une recette qui fera fondre nos sportifs !",
+        "category": "plat",
+        "prepTime": 9,
+        "cookTime": 12,
+        "portions": 3,
+        "difficulty": "Très facile",
+        "ingredients": [
+            {
+                "name": "riz",
+                "quantity": 210,
+                "unit": "g"
+            },
+            {
+                "name": "œuf",
+                "quantity": 3,
+                "unit": "pièce"
+            },
+            {
+                "name": "pois chiches (cuits)",
+                "quantity": 300,
+                "unit": "g"
+            },
+            {
+                "name": "poireau",
+                "quantity": 750,
+                "unit": "g"
+            },
+            {
+                "name": "yaourt grec",
+                "quantity": 3,
+                "unit": "cuillère à soupe"
+            },
+            {
+                "name": "crème fraîche",
+                "quantity": 150,
+                "unit": "g"
+            },
+            {
+                "name": "curry (poudre)",
+                "quantity": 2,
+                "unit": "cuillère à café"
+            },
+            {
+                "name": "beurre",
+                "quantity": 3,
+                "unit": "noisette"
+            }
+        ],
+        "steps": [
+            {
+                "description": "Dans une casserole d'eau bouillante salée, faites cuire le riz selon les instructions du paquet. En fin de cuisson, égouttez-le et réservez au chaud."
+            },
+            {
+                "description": "Pendant ce temps, coupez les extrémités du poireau puis émincez-le finement. Placez-le dans une passoire et rincez abondamment pour retirer les impuretés."
+            },
+            {
+                "description": "Faites fondre une noisette de beurre dans une poêle, sur feu moyen. Ajoutez le poireau égoutté et la moitié du curry. Salez, poivrez et faites-le revenir 2 minutes sur feu vif, en remuant."
+            },
+            {
+                "description": "Baissez le feu sur feu moyen, puis ajoutez la crème fraîche. Mélangez, puis couvrez et laissez mijoter 7 à 8 minutes."
+            },
+            {
+                "description": "En parallèle, faites fondre une noisette de beurre dans une seconde poêle, sur feu moyen. Ajoutez les pois chiches et le reste du curry. Faites-les griller 4 à 5 minutes. Réservez."
+            },
+            {
+                "description": "Pendant ce temps, faites cuire les œufs 6 minutes dans une casserole d'eau bouillante. Une fois cuits, plongez-les dans de l'eau froide pour stopper la cuisson. Enlevez la coquille délicatement."
+            },
+            {
+                "description": "Préparez la sauce au yaourt. Dans un bol, mélangez : le yaourt grec et un filet d'huile d'olive. Salez et poivrez."
+            },
+            {
+                "description": "Servez le riz dans une assiette avec la fondue de poireaux, les pois chiches, l'œuf coupé en deux et la sauce au yaourt. Re-assaisonnez selon vos goûts, c'est prêt !"
+            }
+        ],
+        "tags": [
+            "végétarien",
+            "bowl",
+            "pois chiches",
+            "poireaux",
+            "œuf"
+        ],
+        "source": "https://jow.fr/recipes/bowl-pois-chiches-fondue-de-poireaux-et-oeuf-9d7ogcrw1yjo3ggt15an",
+        "createdAt": "2026-12-29T00:00:00Z",
+        "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+        "id": "52",
+        "name": "Curry de lentilles & cheese naan à La Vache Qui Rit®",
+        "description": "Encore meilleur qu'au resto !",
+        "category": "plat",
+        "prepTime": 14,
+        "cookTime": 20,
+        "portions": 4,
+        "difficulty": "Facile",
+        "ingredients": [
+            {
+                "name": "pâte à pizza",
+                "quantity": 2,
+                "unit": "pièce"
+            },
+            {
+                "name": "fromage triangle",
+                "quantity": 8,
+                "unit": "pièce"
+            },
+            {
+                "name": "lentilles corail",
+                "quantity": 200,
+                "unit": "g"
+            },
+            {
+                "name": "sauce tomate (basilic)",
+                "quantity": 200,
+                "unit": "g"
+            },
+            {
+                "name": "épinards (jeunes pousses)",
+                "quantity": 400,
+                "unit": "g"
+            },
+            {
+                "name": "lait de coco",
+                "quantity": 200,
+                "unit": "ml"
+            },
+            {
+                "name": "curry (poudre)",
+                "quantity": 4,
+                "unit": "cuillère à café"
+            },
+            {
+                "name": "eau",
+                "quantity": 600,
+                "unit": "ml"
+            }
+        ],
+        "steps": [
+            {
+                "description": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les lentilles et le curry. Faites-les revenir 1 à 2 minutes."
+            },
+            {
+                "description": "Ajoutez la sauce tomate, le lait de coco et 150 ml d'eau par personne. Salez, poivrez et mélangez le tout. Couvrez et laissez mijoter 25 minutes, sur feu doux, en remuant de temps en temps."
+            },
+            {
+                "description": "Pendant ce temps, préparez les cheese naan. Déroulez la pâte à pizza, puis découpez-la en 4 sections égales."
+            },
+            {
+                "description": "Disposez les portions de fromage au centre de chaque quartier de pâte."
+            },
+            {
+                "description": "Rabattez les bords de pâte vers le centre en les pinçant pour bien les sceller, puis aplatissez les pâtons légèrement à l'aide de vos mains."
+            },
+            {
+                "description": "Retournez les naans, puis étalez-les doucement à l'aide d'un rouleau à pâtisserie sur du papier cuisson ou un plan de travail légèrement fariné. Attention à ne pas trop les aplatir, pour éviter de percer la pâte."
+            },
+            {
+                "description": "Dans une poêle chaude à feu moyen, ajoutez un naan. Faites-le cuire 2 minutes de chaque côté. Répétez l'opération jusqu'à épuisement des naans. Réservez."
+            },
+            {
+                "description": "Au bout de 20 minutes de cuisson, ajoutez les épinards frais ou en conserve préalablement égouttés. Mélangez et poursuivez la cuisson 5 minutes supplémentaires."
+            },
+            {
+                "description": "Servez le curry de lentilles dans un bol ou une assiette creuse avec les cheese naan. Re-assaisonnez selon vos goûts, c'est prêt !"
+            }
+        ],
+        "tags": [
+            "végétarien",
+            "curry",
+            "lentilles",
+            "cheese naan"
+        ],
+        "source": "https://jow.fr/recipes/curry-de-lentilles-et-cheese-naan-a-la-vache-qui-rit-98vuldx7295khum10f1u",
+        "createdAt": "2026-12-29T00:00:00Z",
+        "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+        "id": "53",
+        "name": "Curry de haricots rouges",
+        "description": "Un curry végétarien au bon goût de lait de coco !",
+        "category": "plat",
+        "prepTime": 5,
+        "cookTime": 10,
+        "portions": 3,
+        "difficulty": "Très facile",
+        "ingredients": [
+            {
+                "name": "haricots rouges (cuits)",
+                "quantity": 300,
+                "unit": "g"
+            },
+            {
+                "name": "riz",
+                "quantity": 210,
+                "unit": "g"
+            },
+            {
+                "name": "oignon rouge",
+                "quantity": 0.75,
+                "unit": "pièce"
+            },
+            {
+                "name": "lait de coco",
+                "quantity": 180,
+                "unit": "ml"
+            },
+            {
+                "name": "tomate (chair)",
+                "quantity": 150,
+                "unit": "g"
+            },
+            {
+                "name": "cumin (moulu)",
+                "quantity": 3,
+                "unit": "pincée"
+            },
+            {
+                "name": "curry (poudre)",
+                "quantity": 0.75,
+                "unit": "pincée"
+            },
+            {
+                "name": "coriandre (frais)",
+                "quantity": 0.3,
+                "unit": "botte"
+            },
+            {
+                "name": "huile d'olive",
+                "quantity": 3,
+                "unit": "cuillère à café"
+            },
+            {
+                "name": "eau",
+                "quantity": 90,
+                "unit": "ml"
+            }
+        ],
+        "steps": [
+            {
+                "description": "Dans une casserole d'eau bouillante salée, faites cuire le riz selon les instructions du paquet. En fin de cuisson, égouttez-le."
+            },
+            {
+                "description": "Pendant ce temps, épluchez puis coupez les oignons en fines lamelles."
+            },
+            {
+                "description": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et faites-les revenir 2 minutes, en mélangeant."
+            },
+            {
+                "description": "Ajoutez le cumin, le curry et du piment selon vos goûts (optionnel). Mélangez bien et poursuivez la cuisson 1 minute."
+            },
+            {
+                "description": "Ajoutez le lait de coco, le concassé de tomates et 30 ml d'eau par personne. Salez, poivrez et mélangez bien. Couvrez et laissez mijoter 5 minutes, sur feu doux."
+            },
+            {
+                "description": "Au bout de 5 minutes, ajoutez les haricots rouges égouttés. Mélangez bien, puis couvrez et poursuivez la cuisson 5 minutes supplémentaires."
+            },
+            {
+                "description": "Servez le riz dans une assiette avec le curry de haricots rouges. Ajoutez quelques feuilles de coriandre, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !"
+            }
+        ],
+        "tags": [
+            "végétarien",
+            "curry",
+            "haricots rouges",
+            "riz"
+        ],
+        "source": "https://jow.fr/recipes/curry-de-haricots-rouges-8db7b282kyyrjt5g18ve",
+        "createdAt": "2026-12-29T00:00:00Z",
+        "updatedAt": "2026-12-29T00:00:00Z"
     }
 ]
